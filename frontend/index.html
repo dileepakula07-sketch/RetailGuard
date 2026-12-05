@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f9fc" />
+  <title>RetailGuard — Retail Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="RetailGuard home">
+        <span class="brand-mark"><i class="fa-solid fa-shield-halved"></i></span>
+        <span><strong>RetailGuard</strong><small>RETAIL ANALYTICS</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" id="navigation">
+        <button class="nav-item active" data-page="overview"><i class="fa-solid fa-grid-2"></i><span>Overview</span></button>
+        <div class="nav-caption">CUSTOMER ANALYTICS</div>
+        <button class="nav-item" data-page="customers"><i class="fa-solid fa-users"></i><span>Customer 360</span></button>
+        <button class="nav-item" data-page="segmentation"><i class="fa-solid fa-chart-pie"></i><span>Customer Segmentation</span></button>
+        <button class="nav-item" data-page="rfm"><i class="fa-solid fa-layer-group"></i><span>RFM Analysis</span></button>
+        <button class="nav-item" data-page="inactivity"><i class="fa-regular fa-clock"></i><span>Customer Inactivity</span></button>
+        <button class="nav-item" data-page="clv"><i class="fa-solid fa-gem"></i><span>Customer Lifetime Value</span></button>
+        <div class="nav-caption">PRODUCT & SALES</div>
+        <button class="nav-item" data-page="products"><i class="fa-solid fa-box"></i><span>Product Intelligence</span></button>
+       
+        
+        <button class="nav-item" data-page="returns">
+  <i class="fa-solid fa-arrow-rotate-left"></i>
+  <span>Return Analytics</span>
+</button>
+
+
+        <button class="nav-item" data-page="geography"><i class="fa-solid fa-globe"></i><span>Geographic Analysis</span></button>
+        <button class="nav-item" data-page="financial"><i class="fa-solid fa-coins"></i><span>Financial Impact</span></button>
+        <div class="nav-caption">RISK & INVESTIGATION</div>
+        <button class="nav-item" data-page="anomalies"><i class="fa-solid fa-triangle-exclamation"></i><span>Anomaly Detection</span></button>
+        <button class="nav-item" data-page="investigation"><i class="fa-solid fa-magnifying-glass-chart"></i><span>Investigation Center</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="connection-card"><span class="status-dot"></span><div><strong>System status</strong><small id="connectionText">Checking backend…</small></div></div>
+        <div class="sidebar-foot">RetailGuard Analytics <span>v1.0</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu"><i class="fa-solid fa-bars"></i></button>
+        <div class="breadcrumb"><span>Workspace</span><i class="fa-solid fa-chevron-right"></i><strong id="breadcrumbPage">Overview</strong></div>
+        <div class="topbar-right"><span class="top-date" id="todayLabel"></span><div class="avatar">RG</div></div>
+      </header>
+      <section class="page-wrap">
+        <div id="pageContent">
+          <div class="page-heading"><div><div class="eyebrow">RETAIL PERFORMANCE</div><h1>Business overview</h1><p>A clear picture of your store’s performance and customer activity.</p></div><button class="btn btn-outline" id="refreshButton"><i class="fa-solid fa-rotate"></i> Refresh data</button></div>
+          <div class="loading-panel"><span class="loader"></span> Loading RetailGuard analytics…</div>
+        </div>
+        <footer class="page-footer">© 2026 RetailGuard Analytics <span>Built for smarter retail decisions</span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

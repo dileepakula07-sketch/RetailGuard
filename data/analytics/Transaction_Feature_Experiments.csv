@@ -1,0 +1,5 @@
+Experiment,NumberOfFeatures,Features,AnomalyCount,AnomalyPercentage
+A_Baseline_AllFeatures,6,"InvoiceRevenue, TotalQuantity, UniqueProducts, LineItems, AverageUnitPrice, WeightedAverageUnitPrice",598,3.0
+B_CoreFeatures,4,"InvoiceRevenue, TotalQuantity, UniqueProducts, WeightedAverageUnitPrice",597,2.99
+C_FinancialFeatures,3,"InvoiceRevenue, AverageUnitPrice, WeightedAverageUnitPrice",597,2.99
+D_BasketBehavior,3,"TotalQuantity, UniqueProducts, LineItems",599,3.0
